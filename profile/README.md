@@ -1,27 +1,37 @@
-# D4rk-Wolf
+<a href="https://d4rkwolf.co.uk/"><img src="./assets/banner.png" alt="D4rkWolf Industries, United Kingdom. Independent work, for the long term. The umbrella name behind D4rkWolf Studios." width="100%"></a>
 
-Independent software and research projects, based in the UK.
+<p align="center">
+  <a href="https://d4rkwolf.co.uk/"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/D4rkWolf-Studios"><b>D4rkWolf Studios</b></a> &nbsp;·&nbsp;
+  <a href="https://d4rkwolf.co.uk/about/"><b>About</b></a> &nbsp;·&nbsp;
+  <a href="https://d4rkwolf.co.uk/contact/"><b>Contact</b></a> &nbsp;·&nbsp;
+  <a href="https://x.com/D4rkWolfHQ"><b>X</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/d4rkwolf_hq/"><b>Instagram</b></a>
+</p>
 
-**D4rkWolf Industries** is the proposed holding company. **D4rkWolf Studios** is the proposed business for developing and commercialising selected products. Incorporation, ownership arrangements and IP assignment remain unresolved; repository and brand names do not establish company ownership.
+## About
 
-[![Website](https://img.shields.io/badge/Website-d4rkwolf.co.uk-000000?style=flat&logo=googlechrome&logoColor=white)](https://d4rkwolf.co.uk/)
-[![Twitter](https://img.shields.io/badge/Twitter-%40turkishDW-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/turkishDW)
-[![Discord](https://img.shields.io/badge/Discord-Join-000000?style=flat&logo=discord&logoColor=white)](https://discord.gg/DRwwWJ7m)
+D4rkWolf Industries is the umbrella name for D4rkWolf's independent work in the United Kingdom. Products are developed under D4rkWolf Studios; this organisation holds the website, brand and planning work behind it.
 
-## Projects and research
+## Where to find things
 
-| Project | Focus | Current status |
-| --- | --- | --- |
-| **Fleet Platform** *(working title)* | Software for chauffeur and executive-car bookings, driver coordination and invoicing | Early development; selected for the first bounded UK research effort. No commercial launch confirmed. |
-| **My Life Tracker** | Potential paid web/mobile app | Candidate venture; release readiness and demand not established. |
-| **LandLordLens** | UK property and tenancy management | Retained development project; future scope and commercial priority remain open. |
-| **Professional Driver** | PC-first game and potential franchise IP | Candidate venture; release readiness and audience demand not established. |
-| **AEGIS** | Operating system research | Research project; commercial role and corporate placement remain undecided. |
+| | Focus | Link |
+| :-- | :-- | :-- |
+| **D4rkWolf Studios** | Independent software studio: developer tools, apps and plain documentation. | [GitHub](https://github.com/D4rkWolf-Studios) |
+| **Projects** | What the studio is building, with the current status of each project. | [Project list](https://d4rkwolf.co.uk/projects/) |
+| **D4rkWolf website** | About the studio, how it works and how to get in touch. | [d4rkwolf.co.uk](https://d4rkwolf.co.uk/) |
 
-Fleet Platform research will explore UK owner-drivers and small firms coordinating several drivers. We are starting without existing chauffeur-industry contacts, customer access or industry experience. No operators have been contacted or interviewed, and willingness to pay has not been validated. Research selection is not a launch commitment; the first commercial launch priority remains open.
+## Principles
 
-## Other work
+- **Useful first.** Work on things that solve a practical problem.
+- **Careful by default.** Small, reviewable changes, checked in proportion to their risk.
+- **Privacy-conscious.** Collect as little personal data as possible.
+- **Honest status.** Say plainly what is available and what is still in development.
 
-Client work, internal tools, personal projects and archives are separate from candidate commercial products. Inclusion in this GitHub organisation does not imply a current service offering, commercial availability or an IP transfer.
+## Get in touch
 
-*Status updated: 4 October 2026.*
+Questions and feedback are welcome at **[support@d4rkwolf.co.uk](mailto:support@d4rkwolf.co.uk)**.
+
+<sub>D4rkWolf Industries is the proposed holding company for D4rkWolf Studios. Incorporation and ownership arrangements are not finalised.</sub>
+
+<sub>[Privacy](https://d4rkwolf.co.uk/privacy-policy/) · [Terms](https://d4rkwolf.co.uk/terms-of-service/) · [Support](https://github.com/D4rk-Wolf/.github/blob/main/SUPPORT.md) · [Security](https://github.com/D4rk-Wolf/.github/blob/main/SECURITY.md)</sub>
